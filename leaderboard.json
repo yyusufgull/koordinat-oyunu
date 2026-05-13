@@ -1,0 +1,134 @@
+[
+  {
+    "nickname": "Ahmet",
+    "score": 520,
+    "time": 28,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Zeynep",
+    "score": 480,
+    "time": 29,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Mehmet",
+    "score": 450,
+    "time": 27,
+    "class": "8-B"
+  },
+  {
+    "nickname": "Ayşe",
+    "score": 420,
+    "time": 26,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Can",
+    "score": 390,
+    "time": 25,
+    "class": "8-B"
+  },
+  {
+    "nickname": "Elif",
+    "score": 360,
+    "time": 24,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Burak",
+    "score": 340,
+    "time": 23,
+    "class": "8-B"
+  },
+  {
+    "nickname": "Selin",
+    "score": 320,
+    "time": 22,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Emre",
+    "score": 300,
+    "time": 21,
+    "class": "8-B"
+  },
+  {
+    "nickname": "Deniz",
+    "score": 280,
+    "time": 20,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Yağmur",
+    "score": 260,
+    "time": 19,
+    "class": "8-B"
+  },
+  {
+    "nickname": "Arda",
+    "score": 240,
+    "time": 18,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Ece",
+    "score": 220,
+    "time": 17,
+    "class": "8-B"
+  },
+  {
+    "nickname": "Kaan",
+    "score": 200,
+    "time": 16,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Defne",
+    "score": 180,
+    "time": 15,
+    "class": "8-B"
+  },
+  {
+    "nickname": "yusuf",
+    "score": 180,
+    "time": 30,
+    "class": "8-A"
+  },
+  {
+    "nickname": "YUSUF",
+    "score": 180,
+    "time": 33,
+    "class": "9C"
+  },
+  {
+    "nickname": "Berk",
+    "score": 160,
+    "time": 14,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Nil",
+    "score": 140,
+    "time": 13,
+    "class": "8-B"
+  },
+  {
+    "nickname": "Emir",
+    "score": 120,
+    "time": 12,
+    "class": "8-A"
+  },
+  {
+    "nickname": "Ada",
+    "score": 100,
+    "time": 11,
+    "class": "8-B"
+  },
+  {
+    "nickname": "Mert",
+    "score": 90,
+    "time": 30,
+    "class": "8-A"
+  }
+]

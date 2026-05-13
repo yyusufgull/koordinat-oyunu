@@ -1,0 +1,29 @@
+TESCİLLİ YAZILIM LİSANSI
+========================
+
+Telif Hakkı (c) 2025 [Yusuf GÜL]
+
+KOORDINAT AVCISI - Eğitim Oyunu
+
+Bu yazılım ve ilgili dokümantasyon dosyaları tescillidir ve 
+telif hakkı yasaları ile korunmaktadır.
+
+KULLANIM HAKLARI:
+-----------------
+1. Bu Yazılım, yalnızca eğitim amaçlı kullanım için lisanslanmıştır.
+2. Yazılımı satın alan veya lisans alan kişi/kurum, belirlenen sayıda 
+   bilgisayarda kullanma hakkına sahiptir.
+3. Yazılımın kopyalanması, dağıtılması veya değiştirilmesi yasaktır.
+
+KISITLAMALAR:
+-------------
+1. Yazılımın kaynak kodunu tersine mühendislik yaparak çıkarmak yasaktır.
+2. Yazılımı ticari amaçlarla satmak veya kiralamak yasaktır.
+3. Yazılımın telif hakkı bildirimlerini kaldırmak yasaktır.
+
+GARANTİ REDDİ:
+--------------
+Bu yazılım "olduğu gibi" sağlanmaktadır. Yazılımın kullanımından doğacak 
+hiçbir sorundan geliştirici sorumlu tutulamaz.
+
+İletişim: [zyusuf_16@hotmail.com]
